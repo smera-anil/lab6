@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 flex flex-col items-center min-h-screen p-4">
+
+  <h1 class="text-2xl font-bold mb-4">Registration Form</h1>
+  <p class="text-gray-600 mb-6">Please fill out the details below and choose your preferred time.</p>
+
+  <form id="infoForm" class="bg-white p-6 rounded shadow w-full max-w-md space-y-4">
+    <div>
+      <label for="fullName" class="block font-medium">Full Name</label>
+      <input type="text" id="fullName" class="w-full border px-2 py-1" />
+    </div>
+
+    <div>
+      <label for="emailAddress" class="block font-medium">Email</label>
+      <input type="email" id="emailAddress" class="w-full border px-2 py-1" />
+    </div>
+
+    <div>
+      <label for="domainField" class="block font-medium">Course</label>
+      <input type="text" id="domainField" class="w-full border px-2 py-1" />
+    </div>
+
+    <div>
+      <p class="font-medium">Preferred Time</p>
+      <label class="radio-label">
+        <input type="radio" name="time" value="Morning" />
+        Morning
+      </label>
+      <label class="radio-label">
+        <input type="radio" name="time" value="Afternoon" />
+        Afternoon
+      </label>
+      <label class="radio-label">
+        <input type="radio" name="time" value="Evening" />
+        Evening
+      </label>
+    </div>
+
+    <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded">Submit</button>
+  </form>
+
+  <div id="resultBox" class="bg-blue-100 p-4 mt-6 hidden w-full max-w-md rounded text-sm">
+    <h2 class="text-lg font-semibold mb-2">Submitted Information</h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
